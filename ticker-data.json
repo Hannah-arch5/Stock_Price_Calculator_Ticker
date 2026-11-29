@@ -1028,13 +1028,13 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": ""
         }
       ],
       "nameFetched": true,
       "name": "英伟达",
-      "urgency": "orange",
+      "urgency": "red",
       "qty": "23",
       "cost": "149.80",
       "note": "",
@@ -1075,5 +1075,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795964217061
+  "lastUpdated": 1795964223128
 }
