@@ -1063,7 +1063,7 @@
     "D买点1",
     "D卖点1",
     "W卖点2",
-    "New Label"
+    "M卖点1"
   ],
   "calcInputs": {
     "currency": "¥",
@@ -1075,5 +1075,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795963911664
+  "lastUpdated": 1795963925413
 }
