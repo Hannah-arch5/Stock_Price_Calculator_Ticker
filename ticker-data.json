@@ -999,7 +999,7 @@
       "symbol": "NVDA",
       "records": [
         {
-          "type": "Target Projection",
+          "type": "D卖点1",
           "mode": "target",
           "symbol": "NVDA",
           "details": "<span>Base: ¥124.5</span><span>Up 52%</span>",
@@ -1034,11 +1034,11 @@
     "D安全线",
     "D买点2",
     "D卖点2",
-    "D卖点1",
     "W卖点1",
     "W买点1",
     "W买点2",
-    "D买点1"
+    "D买点1",
+    "D卖点1"
   ],
   "calcInputs": {
     "currency": "¥",
@@ -1050,5 +1050,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795956729284
+  "lastUpdated": 1795956731662
 }
