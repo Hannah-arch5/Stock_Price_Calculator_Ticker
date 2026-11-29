@@ -352,7 +352,7 @@
           "highlighted": false
         },
         {
-          "type": "Target Projection",
+          "type": "W卖点2",
           "mode": "target",
           "symbol": "002518",
           "details": "<span>Base: ¥22.52</span><span>Up 39%</span>",
@@ -1051,7 +1051,6 @@
     "目前30已涨",
     "目前D已涨",
     "30卖点2",
-    "W卖点2",
     "30买点1",
     "30卖点1",
     "D安全线",
@@ -1061,7 +1060,8 @@
     "W买点1",
     "W买点2",
     "D买点1",
-    "D卖点1"
+    "D卖点1",
+    "W卖点2"
   ],
   "calcInputs": {
     "currency": "¥",
@@ -1073,5 +1073,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795960616096
+  "lastUpdated": 1795960622609
 }
