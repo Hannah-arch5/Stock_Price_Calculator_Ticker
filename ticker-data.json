@@ -1,6 +1,27 @@
 {
   "historyRecords": [
     {
+      "symbol": "NVDA",
+      "records": [
+        {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "NVDA",
+          "details": "<span>Base: ¥124.5</span><span>Up 52%</span>",
+          "result": "¥189.24",
+          "isUp": true,
+          "inputs": {
+            "base": 124.5,
+            "perc": 52,
+            "isUp": true
+          },
+          "currency": "¥"
+        }
+      ],
+      "nameFetched": true,
+      "name": "英伟达"
+    },
+    {
       "symbol": "300775",
       "records": [
         {
@@ -1027,5 +1048,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795956687797
+  "lastUpdated": 1795956692172
 }
