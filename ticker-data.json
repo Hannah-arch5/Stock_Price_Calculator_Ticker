@@ -667,7 +667,7 @@
             "final": 222.57
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": ""
         },
         {
@@ -683,7 +683,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": ""
         },
         {
@@ -699,7 +699,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "200",
           "highlighted": true
         },
@@ -716,13 +716,13 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": ""
         }
       ],
       "nameFetched": true,
       "name": "光库科技",
-      "urgency": "red",
+      "urgency": "orange",
       "note": "211.50 -100买入\n206 -100卖出（200以下买回才不亏）\n\n没钱的话最好等118左右买回",
       "tf_w": "",
       "tf_d": "",
@@ -1052,5 +1052,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795960185644
+  "lastUpdated": 1795960235049
 }
