@@ -1010,11 +1010,13 @@
             "perc": 52,
             "isUp": true
           },
-          "currency": "¥"
+          "currency": "¥",
+          "urgency": "orange"
         }
       ],
       "nameFetched": true,
-      "name": "英伟达"
+      "name": "英伟达",
+      "urgency": "orange"
     }
   ],
   "historyVersion": "2",
@@ -1048,5 +1050,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795956694882
+  "lastUpdated": 1795956698402
 }
