@@ -1018,7 +1018,7 @@
       "name": "英伟达",
       "urgency": "orange",
       "qty": "23",
-      "cost": "149."
+      "cost": "149.80"
     }
   ],
   "historyVersion": "2",
@@ -1052,5 +1052,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795956742224
+  "lastUpdated": 1795956743891
 }
