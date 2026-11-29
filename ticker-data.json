@@ -293,7 +293,7 @@
           "shares": ""
         },
         {
-          "type": "Target Projection",
+          "type": "M卖点",
           "mode": "target",
           "symbol": "600481",
           "details": "<span>Base: ¥2.99</span><span>Up 65%</span>",
@@ -1074,5 +1074,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795961057850
+  "lastUpdated": 1795961068033
 }
