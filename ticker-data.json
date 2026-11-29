@@ -98,7 +98,7 @@
           "highlighted": true
         },
         {
-          "type": "Target Projection",
+          "type": "M卖点1",
           "mode": "target",
           "symbol": "300118",
           "details": "<span>Base: ¥6.75</span><span>Up 90%</span>",
@@ -1075,5 +1075,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795963925413
+  "lastUpdated": 1795963927573
 }
