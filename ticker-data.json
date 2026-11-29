@@ -745,7 +745,7 @@
             "final": 58.75
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": ""
         },
         {
@@ -761,7 +761,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": ""
         },
         {
@@ -777,7 +777,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "300",
           "highlighted": true
         },
@@ -794,7 +794,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "400",
           "highlighted": false
         },
@@ -811,7 +811,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "",
           "highlighted": false
         },
@@ -828,7 +828,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "300",
           "highlighted": false
         }
@@ -841,7 +841,7 @@
       "name": "工业富联",
       "cost": "59.106",
       "qty": "800",
-      "urgency": "red"
+      "urgency": "orange"
     },
     {
       "symbol": "688008",
@@ -1052,5 +1052,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795960235049
+  "lastUpdated": 1795960239070
 }
