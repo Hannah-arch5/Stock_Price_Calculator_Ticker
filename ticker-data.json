@@ -261,6 +261,21 @@
       "symbol": "600481",
       "records": [
         {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "600481",
+          "details": "<span>Base: ¥2.99</span><span>Up 65%</span>",
+          "result": "¥4.9335",
+          "isUp": true,
+          "inputs": {
+            "base": 2.99,
+            "perc": 65,
+            "isUp": true
+          },
+          "currency": "¥",
+          "urgency": "green"
+        },
+        {
           "type": "目前D已涨",
           "mode": "percentage",
           "symbol": "600482",
@@ -1058,5 +1073,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795961052217
+  "lastUpdated": 1795961054410
 }
