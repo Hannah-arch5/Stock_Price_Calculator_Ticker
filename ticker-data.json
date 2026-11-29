@@ -145,21 +145,6 @@
       "symbol": "002865",
       "records": [
         {
-          "type": "Target Projection",
-          "mode": "target",
-          "symbol": "002865",
-          "details": "<span>Base: ¥32.38</span><span>Down 8%</span>",
-          "result": "¥29.7896",
-          "isUp": false,
-          "inputs": {
-            "base": 32.38,
-            "perc": 8,
-            "isUp": false
-          },
-          "currency": "¥",
-          "urgency": "orange"
-        },
-        {
           "type": "目前W已涨",
           "mode": "percentage",
           "symbol": "600481",
@@ -208,6 +193,22 @@
           "urgency": "orange",
           "shares": "1400",
           "highlighted": true
+        },
+        {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "002865",
+          "details": "<span>Base: ¥32.38</span><span>Down 8%</span>",
+          "result": "¥29.7896",
+          "isUp": false,
+          "inputs": {
+            "base": 32.38,
+            "perc": 8,
+            "isUp": false
+          },
+          "currency": "¥",
+          "urgency": "orange",
+          "shares": ""
         },
         {
           "type": "W买点1",
@@ -1090,5 +1091,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795964360624
+  "lastUpdated": 1795964364186
 }
