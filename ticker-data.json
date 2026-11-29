@@ -981,7 +981,7 @@
             "isUp": true
           },
           "currency": "$",
-          "urgency": "orange",
+          "urgency": "green",
           "shares": ""
         }
       ],
@@ -993,7 +993,7 @@
       "tf_w": "",
       "tf_d": "",
       "tf_30": "",
-      "urgency": "orange"
+      "urgency": "green"
     }
   ],
   "historyVersion": "2",
@@ -1027,5 +1027,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795956572626
+  "lastUpdated": 1795956677352
 }
