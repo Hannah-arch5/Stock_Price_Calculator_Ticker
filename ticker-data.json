@@ -77,7 +77,7 @@
             "final": 11.92
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "green",
           "shares": ""
         },
         {
@@ -93,7 +93,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "green",
           "shares": "5500",
           "highlighted": true
         },
@@ -110,7 +110,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "green",
           "shares": "5500"
         },
         {
@@ -126,7 +126,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "green",
           "shares": "800",
           "highlighted": true
         }
@@ -139,7 +139,7 @@
       "name": "东方日升",
       "cost": "15.344",
       "qty": "7600",
-      "urgency": "red"
+      "urgency": "green"
     },
     {
       "symbol": "002865",
@@ -1075,5 +1075,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795963947858
+  "lastUpdated": 1795963949737
 }
