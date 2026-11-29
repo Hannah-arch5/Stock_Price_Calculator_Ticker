@@ -320,21 +320,6 @@
       "symbol": "002518",
       "records": [
         {
-          "type": "Target Projection",
-          "mode": "target",
-          "symbol": "002518",
-          "details": "<span>Base: ¥22.52</span><span>Up 39%</span>",
-          "result": "¥31.3028",
-          "isUp": true,
-          "inputs": {
-            "base": 22.52,
-            "perc": 39,
-            "isUp": true
-          },
-          "currency": "¥",
-          "urgency": "red"
-        },
-        {
           "type": "D已涨",
           "mode": "percentage",
           "symbol": "002518",
@@ -365,6 +350,22 @@
           "urgency": "red",
           "shares": "",
           "highlighted": false
+        },
+        {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "002518",
+          "details": "<span>Base: ¥22.52</span><span>Up 39%</span>",
+          "result": "¥31.3028",
+          "isUp": true,
+          "inputs": {
+            "base": 22.52,
+            "perc": 39,
+            "isUp": true
+          },
+          "currency": "¥",
+          "urgency": "red",
+          "shares": ""
         },
         {
           "type": "W买点1",
@@ -1026,14 +1027,19 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "orange"
+          "urgency": "orange",
+          "shares": ""
         }
       ],
       "nameFetched": true,
       "name": "英伟达",
       "urgency": "orange",
       "qty": "23",
-      "cost": "149.80"
+      "cost": "149.80",
+      "note": "",
+      "tf_w": "",
+      "tf_d": "",
+      "tf_30": ""
     }
   ],
   "historyVersion": "2",
@@ -1067,5 +1073,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1795960607416
+  "lastUpdated": 1795960616096
 }
