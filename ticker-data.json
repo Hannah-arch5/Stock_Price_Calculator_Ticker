@@ -337,6 +337,21 @@
       "symbol": "002518",
       "records": [
         {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "002518",
+          "details": "<span>Base: ¥26.3</span><span>Down 5%</span>",
+          "result": "¥24.985",
+          "isUp": false,
+          "inputs": {
+            "base": 26.3,
+            "perc": 5,
+            "isUp": false
+          },
+          "currency": "¥",
+          "urgency": "orange"
+        },
+        {
           "type": "D已涨",
           "mode": "percentage",
           "symbol": "002518",
@@ -1153,10 +1168,10 @@
     "stock1": "002518",
     "basePrice": "26.30",
     "moveDown": true,
-    "percentChange": "9",
+    "percentChange": "5",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796043725782
+  "lastUpdated": 1796043729648
 }
