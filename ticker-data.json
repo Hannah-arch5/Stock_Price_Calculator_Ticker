@@ -1184,13 +1184,13 @@
   ],
   "calcInputs": {
     "currency": "¥",
-    "stock1": "002865",
-    "basePrice": "34.75",
-    "moveDown": true,
-    "percentChange": "8",
+    "stock1": "300775",
+    "basePrice": "14.09",
+    "moveDown": false,
+    "percentChange": "36",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796045166342
+  "lastUpdated": 1796045556112
 }
