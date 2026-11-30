@@ -593,21 +593,6 @@
       "symbol": "000070",
       "records": [
         {
-          "type": "Target Projection",
-          "mode": "target",
-          "symbol": "000070",
-          "details": "<span>Base: ¥10.42</span><span>Up 30%</span>",
-          "result": "¥13.546",
-          "isUp": true,
-          "inputs": {
-            "base": 10.42,
-            "perc": 30,
-            "isUp": true
-          },
-          "currency": "¥",
-          "urgency": "red"
-        },
-        {
           "type": "目前D已涨",
           "mode": "percentage",
           "symbol": "601138",
@@ -639,6 +624,22 @@
           "urgency": "red",
           "shares": "1000",
           "highlighted": true
+        },
+        {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "000070",
+          "details": "<span>Base: ¥10.42</span><span>Up 30%</span>",
+          "result": "¥13.546",
+          "isUp": true,
+          "inputs": {
+            "base": 10.42,
+            "perc": 30,
+            "isUp": true
+          },
+          "currency": "¥",
+          "urgency": "red",
+          "shares": ""
         },
         {
           "type": "W买点1",
@@ -1124,5 +1125,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796042680457
+  "lastUpdated": 1796042683531
 }
