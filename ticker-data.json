@@ -352,7 +352,7 @@
           "shares": ""
         },
         {
-          "type": "Target Projection",
+          "type": "30买点2",
           "mode": "target",
           "symbol": "002518",
           "details": "<span>Base: ¥26.3</span><span>Down 9%</span>",
@@ -1158,5 +1158,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796043707313
+  "lastUpdated": 1796043725782
 }
