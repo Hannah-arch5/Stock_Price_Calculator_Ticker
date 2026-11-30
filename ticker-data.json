@@ -161,6 +161,23 @@
           "highlighted": false
         },
         {
+          "type": "30买点1",
+          "mode": "target",
+          "symbol": "002865",
+          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">33.57</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Down</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">8</span>%</span></span>",
+          "result": "¥30.8844",
+          "isUp": false,
+          "inputs": {
+            "base": 33.57,
+            "perc": 8,
+            "isUp": false
+          },
+          "currency": "¥",
+          "urgency": "orange",
+          "shares": "700",
+          "highlighted": true
+        },
+        {
           "type": "W卖点1",
           "mode": "target",
           "symbol": "002865",
@@ -192,23 +209,6 @@
           "currency": "¥",
           "urgency": "orange",
           "shares": "1400",
-          "highlighted": true
-        },
-        {
-          "type": "30买点1",
-          "mode": "target",
-          "symbol": "002865",
-          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">33.57</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Down</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">8</span>%</span></span>",
-          "result": "¥30.8844",
-          "isUp": false,
-          "inputs": {
-            "base": 33.57,
-            "perc": 8,
-            "isUp": false
-          },
-          "currency": "¥",
-          "urgency": "orange",
-          "shares": "700",
           "highlighted": true
         },
         {
@@ -1175,5 +1175,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796044577679
+  "lastUpdated": 1796044615553
 }
