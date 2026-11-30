@@ -768,6 +768,21 @@
       "symbol": "601138",
       "records": [
         {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "601138",
+          "details": "<span>Base: ¥46.49</span><span>Down 17%</span>",
+          "result": "¥38.5867",
+          "isUp": false,
+          "inputs": {
+            "base": 46.49,
+            "perc": 17,
+            "isUp": false
+          },
+          "currency": "¥",
+          "urgency": "orange"
+        },
+        {
           "type": "目前D已涨",
           "mode": "percentage",
           "symbol": "601138",
@@ -1092,5 +1107,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796042136984
+  "lastUpdated": 1796042334925
 }
