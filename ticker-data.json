@@ -337,6 +337,21 @@
       "symbol": "002518",
       "records": [
         {
+          "type": "D已涨",
+          "mode": "percentage",
+          "symbol": "002518",
+          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"initial\"><span class=\"edit-container-val\">29.26</span></span></span><span>Target: ¥<span class=\"edit-trigger-val\" data-field=\"final\"><span class=\"edit-container-val\">36.5</span></span></span>",
+          "result": "24.74%",
+          "isUp": true,
+          "inputs": {
+            "initial": 29.26,
+            "final": 36.5
+          },
+          "currency": "¥",
+          "urgency": "orange",
+          "shares": ""
+        },
+        {
           "type": "Target Projection",
           "mode": "target",
           "symbol": "002518",
@@ -347,20 +362,6 @@
             "base": 28.2626,
             "perc": 9.5,
             "isUp": false
-          },
-          "currency": "¥",
-          "urgency": "orange"
-        },
-        {
-          "type": "D已涨",
-          "mode": "percentage",
-          "symbol": "002518",
-          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"initial\"><span class=\"edit-container-val\">29.26</span></span></span><span>Target: ¥<span class=\"edit-trigger-val\" data-field=\"final\"><span class=\"edit-container-val\">36.5</span></span></span>",
-          "result": "24.74%",
-          "isUp": true,
-          "inputs": {
-            "initial": 29.26,
-            "final": 36.5
           },
           "currency": "¥",
           "urgency": "orange",
@@ -1140,5 +1141,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796043326924
+  "lastUpdated": 1796043330550
 }
