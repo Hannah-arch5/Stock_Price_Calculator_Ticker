@@ -524,7 +524,7 @@
             "final": 30.9
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": ""
         },
         {
@@ -540,7 +540,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "",
           "highlighted": false
         },
@@ -557,7 +557,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "300",
           "highlighted": true
         },
@@ -574,7 +574,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "red",
+          "urgency": "orange",
           "shares": "400",
           "highlighted": true
         }
@@ -587,7 +587,7 @@
       "tf_30": "等待回抽0轴低点",
       "cost": "38.545",
       "qty": "400",
-      "urgency": "red"
+      "urgency": "orange"
     },
     {
       "symbol": "000070",
@@ -1125,5 +1125,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796042990128
+  "lastUpdated": 1796043098583
 }
