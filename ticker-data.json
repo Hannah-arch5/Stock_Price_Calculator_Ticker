@@ -1086,11 +1086,11 @@
     "currency": "¥",
     "stock1": "601138",
     "basePrice": "46.49",
-    "moveDown": false,
+    "moveDown": true,
     "percentChange": "35",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796042133193
+  "lastUpdated": 1796042134156
 }
