@@ -609,7 +609,7 @@
           "highlighted": false
         },
         {
-          "type": "W卖点1",
+          "type": "D卖点1",
           "mode": "target",
           "symbol": "000070",
           "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">10.42</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Up</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">23</span>%</span></span>",
@@ -1108,12 +1108,12 @@
     "D卖点2",
     "W买点1",
     "W买点2",
-    "D卖点1",
     "W卖点2",
     "M卖点1",
     "30买点1",
     "D买点1",
-    "W卖点1"
+    "W卖点1",
+    "D卖点1"
   ],
   "calcInputs": {
     "currency": "¥",
@@ -1125,5 +1125,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796042701145
+  "lastUpdated": 1796042703359
 }
