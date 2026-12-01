@@ -1136,6 +1136,21 @@
           "type": "Target Projection",
           "mode": "target",
           "symbol": "NVDA",
+          "details": "<span>Base: $124.5</span><span>Up 32%</span>",
+          "result": "$164.34",
+          "isUp": true,
+          "inputs": {
+            "base": 124.5,
+            "perc": 32,
+            "isUp": true
+          },
+          "currency": "$",
+          "urgency": "red"
+        },
+        {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "NVDA",
           "details": "<span>Base: $124.5</span><span>Up 30%</span>",
           "result": "$161.85",
           "isUp": true,
@@ -1207,5 +1222,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796122238144
+  "lastUpdated": 1796122240486
 }
