@@ -145,6 +145,21 @@
       "symbol": "002865",
       "records": [
         {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "002865",
+          "details": "<span>Base: ¥33.57</span><span>Down 11%</span>",
+          "result": "¥29.8773",
+          "isUp": false,
+          "inputs": {
+            "base": 33.57,
+            "perc": 11,
+            "isUp": false
+          },
+          "currency": "¥",
+          "urgency": "red"
+        },
+        {
           "type": "目前W已涨",
           "mode": "percentage",
           "symbol": "600481",
@@ -1174,5 +1189,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796152821528
+  "lastUpdated": 1796152823243
 }
