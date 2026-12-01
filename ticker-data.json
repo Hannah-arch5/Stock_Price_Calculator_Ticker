@@ -1202,10 +1202,10 @@
     "stock1": "601138",
     "basePrice": "46.49",
     "moveDown": true,
-    "percentChange": "47",
+    "percentChange": "2",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796151753249
+  "lastUpdated": 1796151766375
 }
