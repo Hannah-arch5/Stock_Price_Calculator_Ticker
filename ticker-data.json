@@ -174,7 +174,7 @@
           },
           "currency": "¥",
           "urgency": "red",
-          "shares": "1400",
+          "shares": "700",
           "highlighted": true
         },
         {
@@ -1174,5 +1174,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796152809279
+  "lastUpdated": 1796152813760
 }
