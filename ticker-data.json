@@ -416,7 +416,7 @@
           "currency": "¥",
           "urgency": "red",
           "shares": "300",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "type": "W卖点2",
@@ -1190,5 +1190,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796152546831
+  "lastUpdated": 1796152559082
 }
