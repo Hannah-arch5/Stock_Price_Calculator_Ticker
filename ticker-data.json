@@ -807,12 +807,12 @@
           "type": "W买点1",
           "mode": "target",
           "symbol": "300620",
-          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">215.9</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Down</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">40</span>%</span></span>",
-          "result": "¥129.54",
+          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">215.9</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Down</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">45</span>%</span></span>",
+          "result": "¥118.745",
           "isUp": false,
           "inputs": {
             "base": 215.9,
-            "perc": 40,
+            "perc": 45,
             "isUp": false
           },
           "currency": "¥",
@@ -1207,5 +1207,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796151965283
+  "lastUpdated": 1796151977548
 }
