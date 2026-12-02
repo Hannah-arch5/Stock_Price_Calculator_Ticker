@@ -156,7 +156,7 @@
             "final": 49.05
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         },
@@ -173,7 +173,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "700",
           "highlighted": true
         },
@@ -190,7 +190,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "700",
           "highlighted": true
         },
@@ -207,7 +207,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "700",
           "highlighted": true
         },
@@ -224,7 +224,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "1400",
           "highlighted": true
         },
@@ -241,7 +241,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "700",
           "highlighted": false
         },
@@ -258,7 +258,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         },
@@ -275,7 +275,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         }
@@ -288,7 +288,7 @@
       "name": "钧达股份",
       "cost": "46.233",
       "qty": "2700",
-      "urgency": "orange"
+      "urgency": "red"
     },
     {
       "symbol": "600481",
@@ -1158,5 +1158,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796228297920
+  "lastUpdated": 1796228300408
 }
