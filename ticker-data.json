@@ -181,11 +181,11 @@
           "type": "30买点2",
           "mode": "target",
           "symbol": "002865",
-          "details": "<span>Base: ¥33.57</span><span>Down 11%</span>",
-          "result": "¥29.8773",
+          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">34.29</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Down</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">11</span>%</span></span>",
+          "result": "¥30.5181",
           "isUp": false,
           "inputs": {
-            "base": 33.57,
+            "base": 34.29,
             "perc": 11,
             "isUp": false
           },
@@ -1158,5 +1158,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796228235077
+  "lastUpdated": 1796228243629
 }
