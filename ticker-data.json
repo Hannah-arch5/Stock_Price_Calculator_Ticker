@@ -660,22 +660,6 @@
           "highlighted": false
         },
         {
-          "type": "W卖点2",
-          "mode": "target",
-          "symbol": "000070",
-          "details": "<span>Base: ¥10.42</span><span>Up 38%</span>",
-          "result": "¥14.3796",
-          "isUp": true,
-          "inputs": {
-            "base": 10.42,
-            "perc": 38,
-            "isUp": true
-          },
-          "currency": "¥",
-          "urgency": "orange",
-          "shares": ""
-        },
-        {
           "type": "W买点1",
           "mode": "target",
           "symbol": "000070",
@@ -1142,5 +1126,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796391830864
+  "lastUpdated": 1796391831761
 }
