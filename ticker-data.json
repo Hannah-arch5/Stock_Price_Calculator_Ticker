@@ -178,23 +178,6 @@
           "highlighted": false
         },
         {
-          "type": "M卖点1",
-          "mode": "target",
-          "symbol": "002865",
-          "details": "<span>Base: ¥26.81</span><span>Up 36%</span>",
-          "result": "¥36.4616",
-          "isUp": true,
-          "inputs": {
-            "base": 26.81,
-            "perc": 36,
-            "isUp": true
-          },
-          "currency": "¥",
-          "urgency": "green",
-          "shares": "700",
-          "highlighted": false
-        },
-        {
           "type": "W卖点2",
           "mode": "target",
           "symbol": "002865",
@@ -1109,5 +1092,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796578015601
+  "lastUpdated": 1796578116017
 }
