@@ -164,11 +164,11 @@
           "type": "30买点2",
           "mode": "target",
           "symbol": "002865",
-          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">34.29</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Up</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">11</span>%</span></span>",
-          "result": "¥38.0619",
+          "details": "<span>Base: ¥<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">30.15</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Up</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">11</span>%</span></span>",
+          "result": "¥33.4665",
           "isUp": true,
           "inputs": {
-            "base": 34.29,
+            "base": 30.15,
             "perc": 11,
             "isUp": true
           },
@@ -1101,13 +1101,13 @@
   ],
   "calcInputs": {
     "currency": "¥",
-    "stock1": "002518",
-    "basePrice": "26.63",
-    "moveDown": true,
-    "percentChange": "9",
+    "stock1": "002865",
+    "basePrice": "30.15",
+    "moveDown": false,
+    "percentChange": "11",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796577997878
+  "lastUpdated": 1796578015601
 }
