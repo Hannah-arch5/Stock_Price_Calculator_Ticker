@@ -656,7 +656,7 @@
           },
           "currency": "¥",
           "urgency": "orange",
-          "shares": "1200",
+          "shares": "1000",
           "highlighted": true
         },
         {
@@ -1092,5 +1092,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796655874590
+  "lastUpdated": 1796656139890
 }
