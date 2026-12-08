@@ -763,7 +763,8 @@
           },
           "currency": "¥",
           "urgency": "red",
-          "shares": ""
+          "shares": "300",
+          "highlighted": true
         },
         {
           "type": "D买点1",
@@ -1075,5 +1076,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796737291338
+  "lastUpdated": 1796737293812
 }
