@@ -348,7 +348,7 @@
             "final": 36.5
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": ""
         },
         {
@@ -364,7 +364,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "800",
           "highlighted": false
         },
@@ -381,7 +381,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "800",
           "highlighted": false
         },
@@ -398,7 +398,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "300",
           "highlighted": true
         },
@@ -415,7 +415,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "orange",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         }
@@ -427,7 +427,7 @@
       "nameFetched": true,
       "name": "科士达",
       "qty": "1200",
-      "urgency": "orange"
+      "urgency": "red"
     },
     {
       "symbol": "600893",
@@ -1076,5 +1076,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1796815763985
+  "lastUpdated": 1796816410292
 }
