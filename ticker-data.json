@@ -1101,14 +1101,14 @@
     "D卖点1"
   ],
   "calcInputs": {
-    "currency": "¥",
-    "stock1": "300118",
-    "basePrice": "6.75",
+    "currency": "$",
+    "stock1": "NVDA",
+    "basePrice": "123.89",
     "moveDown": false,
-    "percentChange": "90",
+    "percentChange": "32",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797260177434
+  "lastUpdated": 1797260187767
 }
