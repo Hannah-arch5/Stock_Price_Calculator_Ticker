@@ -1038,6 +1038,21 @@
           "type": "Target Projection",
           "mode": "target",
           "symbol": "NVDA",
+          "details": "<span>Base: $123.89</span><span>Up 16%</span>",
+          "result": "$143.7124",
+          "isUp": true,
+          "inputs": {
+            "base": 123.89,
+            "perc": 16,
+            "isUp": true
+          },
+          "currency": "$",
+          "urgency": "red"
+        },
+        {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "NVDA",
           "details": "<span>Base: $<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">123.89</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Up</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">32</span>%</span></span>",
           "result": "$163.5348",
           "isUp": true,
@@ -1110,5 +1125,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797260200833
+  "lastUpdated": 1797260202813
 }
