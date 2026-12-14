@@ -337,6 +337,21 @@
       "symbol": "002518",
       "records": [
         {
+          "type": "Target Projection",
+          "mode": "target",
+          "symbol": "002518",
+          "details": "<span>Base: ¥24.16</span><span>Up 20%</span>",
+          "result": "¥28.992",
+          "isUp": true,
+          "inputs": {
+            "base": 24.16,
+            "perc": 20,
+            "isUp": true
+          },
+          "currency": "¥",
+          "urgency": "green"
+        },
+        {
           "type": "D已涨",
           "mode": "percentage",
           "symbol": "002518",
@@ -1092,5 +1107,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797247778459
+  "lastUpdated": 1797247799347
 }
