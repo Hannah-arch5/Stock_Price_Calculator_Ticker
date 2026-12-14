@@ -352,7 +352,7 @@
           "shares": ""
         },
         {
-          "type": "Target Projection",
+          "type": "D卖点1",
           "mode": "target",
           "symbol": "002518",
           "details": "<span>Base: ¥24.16</span><span>Up 20%</span>",
@@ -1092,11 +1092,11 @@
     "W买点1",
     "D买点1",
     "W卖点1",
-    "D卖点1",
     "30买点1",
     "M卖点1",
     "W买点2",
-    "W卖点2"
+    "W卖点2",
+    "D卖点1"
   ],
   "calcInputs": {
     "currency": "¥",
@@ -1108,5 +1108,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797247802353
+  "lastUpdated": 1797247813798
 }
