@@ -444,7 +444,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "green",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         },
@@ -461,7 +461,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "green",
+          "urgency": "red",
           "shares": "",
           "highlighted": true
         },
@@ -478,7 +478,7 @@
             "isUp": false
           },
           "currency": "¥",
-          "urgency": "green",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         },
@@ -495,7 +495,7 @@
             "isUp": true
           },
           "currency": "¥",
-          "urgency": "green",
+          "urgency": "red",
           "shares": "",
           "highlighted": false
         }
@@ -506,7 +506,7 @@
       "tf_30": "等待背驰",
       "nameFetched": true,
       "name": "航发动力",
-      "urgency": "green"
+      "urgency": "red"
     },
     {
       "symbol": "600482",
@@ -1092,5 +1092,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797226627667
+  "lastUpdated": 1797247677012
 }
