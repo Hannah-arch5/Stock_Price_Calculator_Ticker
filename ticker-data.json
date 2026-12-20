@@ -95,7 +95,7 @@
           "currency": "¥",
           "urgency": "green",
           "shares": "5500",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "type": "M卖点1",
@@ -111,7 +111,8 @@
           },
           "currency": "¥",
           "urgency": "green",
-          "shares": "5500"
+          "shares": "5500",
+          "highlighted": true
         },
         {
           "type": "W买点1",
@@ -1117,13 +1118,13 @@
   ],
   "calcInputs": {
     "currency": "¥",
-    "stock1": "600482",
-    "basePrice": "31.18",
-    "moveDown": true,
-    "percentChange": "10",
+    "stock1": "300118",
+    "basePrice": "6.75",
+    "moveDown": false,
+    "percentChange": "40",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797763902877
+  "lastUpdated": 1797782951190
 }
