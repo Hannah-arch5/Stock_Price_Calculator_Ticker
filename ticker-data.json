@@ -1022,12 +1022,12 @@
           "type": "Target Projection",
           "mode": "target",
           "symbol": "NVDA",
-          "details": "<span>Base: $<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">118.25</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Up</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">16</span>%</span></span>",
-          "result": "$137.17",
+          "details": "<span>Base: $<span class=\"edit-trigger-val\" data-field=\"base\"><span class=\"edit-container-val\">118.25</span></span></span><span><span class=\"editable-toggle\" data-field=\"isUp\">Up</span> <span class=\"edit-trigger-val\" data-field=\"perc\"><span class=\"edit-container-val\">32</span>%</span></span>",
+          "result": "$156.09",
           "isUp": true,
           "inputs": {
             "base": 118.25,
-            "perc": 16,
+            "perc": 32,
             "isUp": true
           },
           "currency": "$",
@@ -1109,5 +1109,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1797850573058
+  "lastUpdated": 1797850630183
 }
