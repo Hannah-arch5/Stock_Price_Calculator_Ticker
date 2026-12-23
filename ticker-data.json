@@ -1085,12 +1085,12 @@
   "calcInputs": {
     "currency": "$",
     "stock1": "NVDA",
-    "basePrice": "118.25",
+    "basePrice": "133.61",
     "moveDown": false,
     "percentChange": "32",
     "stock2": "002865",
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1798056748715
+  "lastUpdated": 1798056751765
 }
