@@ -641,7 +641,7 @@
           "currency": "¥",
           "urgency": "orange",
           "shares": "1000",
-          "highlighted": false
+          "highlighted": true
         },
         {
           "type": "W买点1",
@@ -658,7 +658,7 @@
           "currency": "¥",
           "urgency": "orange",
           "shares": "1000",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "type": "W买点2",
@@ -1092,5 +1092,5 @@
     "initialPrice": "150",
     "finalPrice": "189"
   },
-  "lastUpdated": 1798653448092
+  "lastUpdated": 1798668408089
 }
